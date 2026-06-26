@@ -1,3 +1,11 @@
+/*
+ * @FilePath: \RuoYi-Vue3\src\types\api\index.ts
+ * @Author: DMG
+ * @Date: 2026-03-31 21:18:15
+ * @LastEditTime: 2026-04-24 21:48:40
+ * @LastEditors: DMG
+ * @description:
+ */
 /**
  * API 类型统一导出
  */
@@ -24,6 +32,8 @@ export * from "./monitor/jobLog";
 export * from "./monitor/logininfor";
 export * from "./monitor/operlog";
 export * from "./monitor/online";
+// 工作模块
+export * from "./work/work";
 
 // 代码生成模块
 export * from "./tool/gen";
